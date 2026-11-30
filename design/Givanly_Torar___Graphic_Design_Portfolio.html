@@ -1,0 +1,560 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Givanly Torar — Graphic Design Portfolio</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="57269a5d599fb60c===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'aqua-brush': '#83D3DE',
+        'swatch-peach': '#F4D9B8',
+        'swatch-ochre': '#8B6D3B',
+        'swatch-umber': '#633728',
+        'light-primary': '#0B2E3D',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#254454',
+        'light-on-primary-container': '#91B1C4',
+        'light-secondary': '#006972',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#9FEFFB',
+        'light-on-secondary-container': '#096F79',
+        'light-tertiary': '#3B2600',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#543C0E',
+        'light-on-tertiary-container': '#CAA76F',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF9FA',
+        'light-on-background': '#1A1C1D',
+        'light-surface': '#FAF9FA',
+        'light-surface-dim': '#DADADB',
+        'light-surface-bright': '#FAF9FA',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F3F4',
+        'light-surface-container': '#EEEDEF',
+        'light-surface-container-high': '#E8E8E9',
+        'light-surface-container-highest': '#E3E2E3',
+        'light-on-surface': '#1A1C1D',
+        'light-surface-variant': '#DEE3E8',
+        'light-on-surface-variant': '#42474B',
+        'light-outline': '#72787C',
+        'light-outline-variant': '#C2C7CC',
+        'light-inverse-surface': '#2F3032',
+        'light-inverse-on-surface': '#F1F0F2',
+        'light-inverse-primary': '#ABCBDF',
+        'dark-primary': '#ABCBDF',
+        'dark-on-primary': '#133443',
+        'dark-primary-container': '#254454',
+        'dark-on-primary-container': '#91B1C4',
+        'dark-secondary': '#83D3DE',
+        'dark-on-secondary': '#00363C',
+        'dark-secondary-container': '#006B75',
+        'dark-on-secondary-container': '#99E9F4',
+        'dark-tertiary': '#E6C187',
+        'dark-on-tertiary': '#422C01',
+        'dark-tertiary-container': '#543C0E',
+        'dark-on-tertiary-container': '#CAA76F',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121415',
+        'dark-on-background': '#E3E2E3',
+        'dark-surface': '#121415',
+        'dark-surface-dim': '#121415',
+        'dark-surface-bright': '#38393A',
+        'dark-surface-container-lowest': '#0D0E0F',
+        'dark-surface-container-low': '#1A1C1D',
+        'dark-surface-container': '#1E2021',
+        'dark-surface-container-high': '#292A2B',
+        'dark-surface-container-highest': '#343536',
+        'dark-on-surface': '#E3E2E3',
+        'dark-surface-variant': '#42474B',
+        'dark-on-surface-variant': '#C2C7CC',
+        'dark-outline': '#8C9196',
+        'dark-outline-variant': '#42474B',
+        'dark-inverse-surface': '#E3E2E3',
+        'dark-inverse-on-surface': '#2F3032',
+        'dark-inverse-primary': '#446273',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Boogaloo"', 'sans-serif'],
+        'headline': ['"Boogaloo"', 'sans-serif'],
+        'title': ['"Capriola"', 'sans-serif'],
+        'body': ['"Capriola"', 'sans-serif'],
+        'label': ['"Capriola"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['72px', { lineHeight: '76px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-xl-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'display-lg-mobile': ['30px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '400' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Boogaloo&amp;family=Capriola&amp;family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    /* Subtle notebook ruled-lines background for About section */
+    .paper-ruled {
+      background-image: linear-gradient(to bottom, transparent 31px, rgba(11, 46, 61, 0.06) 32px);
+      background-size: 100% 32px;
+    }
+    /* Subtle sketchbook graph-grid background for Work section */
+    .paper-grid {
+      background-image:
+        linear-gradient(to right, rgba(11, 46, 61, 0.05) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(11, 46, 61, 0.05) 1px, transparent 1px);
+      background-size: 28px 28px;
+    }
+  </style>
+</head>
+<body class="bg-light-surface-container-lowest text-light-on-surface antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Navigation -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-6xl mx-auto px-page-margin py-gutter-md flex items-center justify-between gap-gutter-md">
+        <a href="#top" class="flex items-center gap-gutter-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary rounded-sm">
+          <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-aqua-brush text-light-primary font-headline text-title-lg">G</span>
+          <span class="font-headline text-headline-md text-light-primary tracking-tight">GIVANLY.TORAR</span>
+        </a>
+
+        <nav aria-label="Primary" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="#about" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">About</a>
+          <a href="#work" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Selected Work</a>
+          <a href="#contact" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Contact</a>
+        </nav>
+
+        <!-- COMPONENT: button-primary -->
+        <a href="mailto:givanearly@gmail.com" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm rounded-full bg-light-primary text-light-on-primary px-gutter-lg py-gutter-sm font-label text-label-lg shadow-sm transition-transform duration-state-change ease-state-change hover:-translate-y-0.5 hover:bg-light-primary-container focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">mail</span>
+          <span data-design-text-token="label-lg">Say Hello</span>
+        </a>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- Hero Collage Section -->
+      <section class="bg-light-surface-container-lowest pt-gutter-xl pb-section px-page-margin">
+        <div class="max-w-5xl mx-auto relative">
+          <!-- 4-Panel Artwork Collage -->
+          <div class="grid grid-cols-2 gap-gutter-md md:gap-gutter-lg">
+            <div class="rounded-lg overflow-hidden border-4 border-light-surface-container-lowest shadow-md bg-light-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAQyeD3BGTZ5qZquL-I3eBivSqEhJFzsbaSyWf70wiDJMK8bD0uUCPHsz2FVpjvpq1MFN2sd0SK5ig0zZrXAxKeLV-zUP2oLMPdDqFLDZnxZ73YbfMfE0ouHrTvs0QRqEXHV8el5s8Hpfr7IqtpmNWu6Bt9V6N8L4XECF918sgELVwi2a6RbXGjxRcnGaZ1Lsjp6mkYzePhXz3cUJhlOuaoUJu5PNDqzt6J-CzWfyf6N5q64MspOj5kX4sL" alt="Editorial cultural illustration by Givanly Torar" class="w-full h-44 md:h-60 object-cover" data-stitch-original-src="eed1b3846b47bfa6===../../images/collage_editorial.jpg">
+            </div>
+            <div class="rounded-lg overflow-hidden border-4 border-light-surface-container-lowest shadow-md bg-light-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDTEe8tYXCC3U5C2vKSmgPJ9l4SZn7OT0lv9oA7nxG1VbnRcSgi2NQcBAHTOFl2llA0slSQKc6v1mRvXHSA73Ke0okIO3e5qxQUqlBrSIlOcJeljS8EVesR4CGWZD1PificYuEndLiGVvKnEjEeYLbWOY1fa-Khwa6R8u7keTRHQbBAHo-qk45RQ9yV_jrn0ptjxJdFuQJ43xIvdkbgIe7NgCFGYU4kOA8ln8VzZ-KLbQENGi3z60BwerbmZg" alt="Playful space explorer illustration by Givanly Torar" class="w-full h-44 md:h-60 object-cover" data-stitch-original-src="d0b6c9708df0b026===../../images/collage_astronaut.jpg">
+            </div>
+            <div class="rounded-lg overflow-hidden border-4 border-light-surface-container-lowest shadow-md bg-light-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDPm-3FwrU56AoAqy6H_x5KKVV24i3WvcaL-CvMVu47p9idGMoKlHwTG7TTGkwkoibUU6em3EC4bOCLaPTte9szWyB8atJ6ma76AJuayspg9JO7SwaBPqcpFgYhBpPO5KvVB5ktod6uPCJAIMXFU1qQqdINFUcq8kjIYiEVxp7sOudwNGkdwAs5Gs6-38HDZD65AVYKVH87QDlDSqF0B_vhnm4NGET04fZGD3YtbsFHw1klTZO0WYsAvnEtzw" alt="Illustrated packaging and botanical motif design" class="w-full h-44 md:h-60 object-cover" data-stitch-original-src="7d5feb8577e41693===../../images/collage_packaging.jpg">
+            </div>
+            <div class="rounded-lg overflow-hidden border-4 border-light-surface-container-lowest shadow-md bg-light-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAInnzzkJA2YpzI624GQOBe-89BIdoZE3n7dGvq2HHE-_fo3zTdTGlo-N7FF1Av3tRXE4k81wHJoHg-nfNC6Dw_w0FPPqHuMzw679cBn43_kkFdVEJMvGCHKnnvHcikxjBSdwHll3VBOU344S1YnSa2MARjGJjCcehF7ZeHfuRjmAsZlrIfnGLRZZVK8n3EOnXFB2S4h1D70wkYdlSIG9D5oU72ApsLX0Ki39dGAnR_tx0eiE7SXorhds-x" alt="Whimsical woodland character illustration" class="w-full h-44 md:h-60 object-cover" data-stitch-original-src="76bbbfa80895d288===../../images/collage_character.jpg">
+            </div>
+          </div>
+
+          <!-- Centered Overlapping PORTFOLIO Sticker Emblem + Name Pill -->
+          <div class="relative md:absolute md:inset-0 flex flex-col items-center justify-center pointer-events-none mt-gutter-lg md:mt-0">
+            <div class="flex flex-col items-center gap-gutter-sm text-center">
+              <div class="bg-light-surface-container-lowest rounded-full px-gutter-xl py-gutter-sm shadow-xl border-4 border-light-surface-container-lowest -rotate-2">
+                <!-- COMPONENT: typography-display -->
+                <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-xl" class="font-display text-display-xl-mobile md:text-display-xl text-light-primary-container tracking-tight select-none">PORTFOLIO</h1>
+              </div>
+
+              <div class="inline-flex flex-col sm:flex-row items-center gap-gutter-sm bg-aqua-brush text-light-primary rounded-full px-gutter-xl py-gutter-xs shadow-md -rotate-1 border-2 border-light-surface-container-lowest">
+                <span class="font-headline text-headline-md" data-design-text-token="headline-md">GIVANLY TORAR</span>
+                <span class="hidden sm:inline font-body text-label-sm text-light-primary-container" data-design-text-token="label-sm">•</span>
+                <span class="font-body text-label-lg text-light-primary-container" data-design-text-token="label-lg">Graphic Design Student</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section (Ruled Paper Background) -->
+      <section id="about" class="paper-ruled bg-light-surface-container-lowest border-t border-light-outline-variant py-section px-page-margin">
+        <div class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-gutter-xl items-center">
+
+          <!-- Left: Illustrated Avatar + Color Swatches -->
+          <div class="md:col-span-5 flex flex-col items-center md:items-start gap-gutter-md">
+            <div class="w-64 h-64 md:w-72 md:h-72 rounded-xl overflow-hidden bg-light-secondary-container border-4 border-light-surface-container-lowest shadow-md">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCoNG0Q9yuGT0aFL07y9fNaz21CVI5tetskbWrxEy_YA8zFK2nGpEb1wrWLOIuA513nJQXunIOyyFTxQRdgqhy0xjL-5YQbuO880WfWZPUFIx7U5qrj-Y2u3sNISrWyv47CjB3n4NWJxoevXiN4XpaQr27S2gJBoO-_rC23JjjQiYBToX2WYYYxKLo9oAIy3dmUrxQZOfr04ZclKk0rSTJXXNT0dOU9i8EUwqm0eG3dCDdmN6QcUSCoRA" alt="Illustrated portrait of Givanly Gracia Alinsky Torar holding a digital stylus" class="w-full h-full object-cover" data-stitch-original-src="4798c1201bcdf1d9===../../images/avatar_givanly.jpg">
+            </div>
+            <!-- Signature Studio Palette Swatches -->
+            <div class="flex items-center gap-gutter-sm pl-gutter-xs" aria-label="Portfolio signature color palette">
+              <span class="w-5 h-5 rounded-sm bg-light-primary-container shadow-sm" title="Ink Navy"></span>
+              <span class="w-5 h-5 rounded-sm bg-swatch-peach shadow-sm" title="Warm Peach"></span>
+              <span class="w-5 h-5 rounded-sm bg-swatch-ochre shadow-sm" title="Studio Ochre"></span>
+              <span class="w-5 h-5 rounded-sm bg-swatch-umber shadow-sm" title="Rich Umber"></span>
+            </div>
+          </div>
+
+          <!-- Right: About Brush Badge + Bio + Contact Handles -->
+          <div class="md:col-span-7 flex flex-col items-start gap-gutter-lg">
+            <div class="inline-block bg-aqua-brush text-light-primary rounded-full px-gutter-lg py-gutter-xs -rotate-1 shadow-sm">
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg" data-design-text-token="headline-lg">About</h2>
+            </div>
+
+            <!-- COMPONENT: typography-body -->
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
+              Hi, I&#39;m <strong class="text-light-primary font-normal">Givanly Gracia Alinsky Torar</strong> — you can call me Givanly. I&#39;m a college graphic design student exploring brand identities, editorial illustration, and tactile print systems. Between studio classes and late-night sketchbook sessions, I love turning everyday ideas into bold visual stories.
+            </p>
+
+            <!-- Contact Links (Instagram & Gmail only) -->
+            <div class="flex flex-col gap-gutter-sm">
+              <a href="https://instagram.com/givanly_" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-md text-light-primary hover:text-light-secondary transition-colors duration-state-change group">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-md bg-light-secondary-container text-light-on-secondary-container group-hover:bg-aqua-brush transition-colors duration-state-change">
+                  <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3Z"></path>
+                  </svg>
+                </span>
+                <span class="font-body text-title-md" data-design-text-token="title-md">givanly_</span>
+              </a>
+
+              <a href="mailto:givanearly@gmail.com" class="inline-flex items-center gap-gutter-md text-light-primary hover:text-light-secondary transition-colors duration-state-change group">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-md bg-light-secondary-container text-light-on-secondary-container group-hover:bg-aqua-brush transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">mail</span>
+                </span>
+                <span class="font-body text-title-md" data-design-text-token="title-md">givanearly@gmail.com</span>
+              </a>
+            </div>
+
+            <!-- Discipline Chips -->
+            <div class="flex flex-wrap items-center gap-gutter-sm pt-gutter-xs">
+              <span class="inline-flex items-center rounded-full bg-light-surface-container text-light-on-surface-variant px-gutter-md py-gutter-xs font-label text-label-sm" data-design-text-token="label-sm">Brand Identity</span>
+              <span class="inline-flex items-center rounded-full bg-light-surface-container text-light-on-surface-variant px-gutter-md py-gutter-xs font-label text-label-sm" data-design-text-token="label-sm">Editorial Illustration</span>
+              <span class="inline-flex items-center rounded-full bg-light-surface-container text-light-on-surface-variant px-gutter-md py-gutter-xs font-label text-label-sm" data-design-text-token="label-sm">Packaging Design</span>
+              <span class="inline-flex items-center rounded-full bg-light-surface-container text-light-on-surface-variant px-gutter-md py-gutter-xs font-label text-label-sm" data-design-text-token="label-sm">Print &amp; Merchandise</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Selected Work Section (Graph Paper Background) -->
+      <section id="work" class="paper-grid bg-light-surface border-t border-light-outline-variant py-section px-page-margin">
+        <div class="max-w-5xl mx-auto flex flex-col gap-gutter-xl">
+
+          <!-- Section Header + Filter Chips -->
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <div class="inline-block bg-aqua-brush text-light-primary rounded-full px-gutter-lg py-gutter-xs -rotate-1 shadow-sm">
+                <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg" data-design-text-token="headline-lg">Selected Work</h2>
+              </div>
+              <span class="font-body text-label-sm text-light-on-surface-variant hidden sm:inline" data-design-text-token="label-sm">2024 – 2026</span>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-gutter-sm" role="group" aria-label="Filter projects by discipline">
+              <!-- COMPONENT: chip-action -->
+              <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" type="button" data-filter="all" class="filter-chip inline-flex items-center justify-center rounded-full bg-light-primary text-light-on-primary px-gutter-md py-gutter-xs font-label text-label-lg transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg">All Work</span>
+              </button>
+              <button type="button" data-filter="illustration" class="filter-chip inline-flex items-center justify-center rounded-full bg-light-secondary-container text-light-on-secondary-container px-gutter-md py-gutter-xs font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-aqua-brush">
+                <span data-design-text-token="label-lg">Illustration</span>
+              </button>
+              <button type="button" data-filter="branding" class="filter-chip inline-flex items-center justify-center rounded-full bg-light-secondary-container text-light-on-secondary-container px-gutter-md py-gutter-xs font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-aqua-brush">
+                <span data-design-text-token="label-lg">Branding</span>
+              </button>
+              <button type="button" data-filter="print" class="filter-chip inline-flex items-center justify-center rounded-full bg-light-secondary-container text-light-on-secondary-container px-gutter-md py-gutter-xs font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-aqua-brush">
+                <span data-design-text-token="label-lg">Print</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Featured Showcase Card: E-Money Tap-Card Series -->
+          <article data-project-card data-category="illustration" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant shadow-md overflow-hidden grid grid-cols-1 lg:grid-cols-12 items-stretch">
+            <div class="lg:col-span-7 bg-light-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAGpMTP84ZvbfbkF8o8-K6j6crcWjCMglT1qTso0JK2CxLo1nAa8fYge2yGn6w8yXgiENsJKegDmH5d1SvlT1DLM0G16OrWAiKLaIm_JhYVSLOSzrQEagBXr0CvN8Tm7HdfkE5o6ZaM0ujeaOPkgNbkvkIYFdEBWXCVL428rUHPQokUP2lRDMcy5RHIdHe7AhWCi0oVDcOW2tGLA5mg-_xLb_cZdIRvUTypsPZVnIwuXAULSBGXj5XeD9VGK-bwcw" alt="Custom illustrated contactless E-Money transit card series" class="w-full h-64 lg:h-full object-cover" data-stitch-original-src="2df3f74df69ac3b8===../../images/project_emoney_cards.jpg">
+            </div>
+            <div class="lg:col-span-5 p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-sm">
+                <span class="font-body text-label-sm text-light-secondary uppercase" data-design-text-token="label-sm">Studio Project • Card Illustration</span>
+                <h3 class="font-headline text-headline-lg text-light-primary" data-design-text-token="headline-lg">E-Money Tap-Card Series</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  A collectible series of contactless transit and e-money cards pairing heritage folklore motifs with bold vector color blocking and tactile matte finishes.
+                </p>
+              </div>
+              <footer class="flex items-center justify-between gap-gutter-md pt-gutter-sm border-t border-light-outline-variant">
+                <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">2026 • 6 Editions</span>
+                <button type="button" data-open-modal="emoney" class="inline-flex items-center justify-center gap-gutter-xs rounded-full bg-light-primary text-light-on-primary px-gutter-lg py-gutter-xs font-label text-label-lg transition-transform duration-state-change ease-state-change hover:-translate-y-0.5 hover:bg-light-primary-container">
+                  <span data-design-text-token="label-lg">Case Study</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </button>
+              </footer>
+            </div>
+          </article>
+
+          <!-- Two-Column Project Grid -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-xl items-stretch">
+
+            <!-- Project 2: Kopi Pagi Visual Identity -->
+            <!-- COMPONENT: card-interactive -->
+            <article data-project-card data-category="branding" data-open-modal="kopipagi" role="button" tabindex="0" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant shadow-md overflow-hidden flex flex-col transition-transform duration-state-change ease-state-change hover:-translate-y-1 hover:shadow-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary cursor-pointer">
+              <div class="h-56 bg-light-surface-container-low">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrA1peBNEf9_mhivJkd1_Nv2K60i4RD3GGHdDHIzVCUzV6RzrN4W9mX23MpRMdJvaCvSy-N5h81w4D5m9Fe7D4rXPf8ZviK2VARwuHjb5v5BYMzikxaBdlxH9oTePs1EKcVrdoDkLA4iUEbvGcY2bqzHZfvNHlt1Ci0swV-MtmEG1VOREjjk9zN8iwpvSJNdh-WoZco2jwGAnHlKP6uxU6NT7PpABzg_8eC8jchjLLHOEwk0SFcSDTIoCkIK" alt="Kopi Pagi illustrated coffee pouch packaging and brand stickers" class="w-full h-full object-cover" data-stitch-original-src="feb3e0cb53e7afbb===../../images/project_kopi_pagi.jpg">
+              </div>
+              <div class="p-gutter-lg flex-1 flex flex-col justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-body text-label-sm text-light-secondary uppercase" data-design-text-token="label-sm">Coursework • Brand &amp; Packaging</span>
+                  <h3 class="font-title text-title-lg text-light-primary" data-design-text-token="title-lg">Kopi Pagi Visual Identity</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    Warm illustrated coffee pouches, die-cut mascot stickers, and coasters for a neighborhood roastery.
+                  </p>
+                </div>
+                <div class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">
+                  <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">2025</span>
+                  <span class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary">
+                    <span data-design-text-token="label-lg">Inspect</span>
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">open_in_new</span>
+                  </span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 3: Festival Seni Poster Series -->
+            <article data-project-card data-category="print" data-open-modal="festival" role="button" tabindex="0" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant shadow-md overflow-hidden flex flex-col transition-transform duration-state-change ease-state-change hover:-translate-y-1 hover:shadow-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary cursor-pointer">
+              <div class="h-56 bg-light-surface-container-low">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAxqbvzJznkxbmbPuIjM3ZBdXUHkQdbOWhYgcfIUXctBlvBBeu14xQ70FPuOTtt9YCTgV8ye1kbnbDtQ3h-sQugFbvfG_c_FdZs1thSN5j4iYOTw02j0JfxcFxPLXUSzWp0tgv6npZIB0GzfdlYM2j_785BbSH-44wvth0wV1-jqbUwc0ShNem7Elt5grTG4u2fEZm1384iM_frFUTzH-Aiq-uHt1DyUjf3ksK02_WSmBPGK8n_IgZlaSBTOfdPdQ6cXw" alt="Three framed graphic design posters for Festival Seni" class="w-full h-full object-cover" data-stitch-original-src="cb3921faa5bb9413===../../images/project_festival_posters.jpg">
+              </div>
+              <div class="p-gutter-lg flex-1 flex flex-col justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-body text-label-sm text-light-secondary uppercase" data-design-text-token="label-sm">Campus Exhibition • Editorial &amp; Print</span>
+                  <h3 class="font-title text-title-lg text-light-primary" data-design-text-token="title-lg">Festival Seni Poster Series</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    A trio of screen-printed cultural arts posters combining expressive hand-lettering with layered geometric shapes.
+                  </p>
+                </div>
+                <div class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">
+                  <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">2025</span>
+                  <span class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary">
+                    <span data-design-text-token="label-lg">Inspect</span>
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">open_in_new</span>
+                  </span>
+                </div>
+              </div>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact / Closing Band -->
+      <section id="contact" class="bg-light-surface-container-lowest border-t border-light-outline-variant py-section px-page-margin">
+        <div class="max-w-3xl mx-auto text-center flex flex-col items-center gap-gutter-lg">
+          <div class="inline-block bg-aqua-brush text-light-primary rounded-full px-gutter-lg py-gutter-xs -rotate-1 shadow-sm">
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg" data-design-text-token="headline-lg">Let&#39;s Work Together</h2>
+          </div>
+          <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+            Open for internships, student collaborations, and freelance illustration or branding projects. Drop a note anytime.
+          </p>
+          <div class="flex flex-wrap items-center justify-center gap-gutter-md">
+            <!-- COMPONENT: button-with-icon -->
+            <a href="mailto:givanearly@gmail.com" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm rounded-full bg-light-primary text-light-on-primary px-gutter-lg py-gutter-sm font-label text-label-lg shadow-sm transition-transform duration-state-change ease-state-change hover:-translate-y-0.5 hover:bg-light-primary-container focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">mail</span>
+              <span data-design-text-token="label-lg">givanearly@gmail.com</span>
+            </a>
+
+            <!-- COMPONENT: button-secondary -->
+            <a href="https://instagram.com/givanly_" target="_blank" rel="noopener noreferrer" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm rounded-full bg-light-secondary-container text-light-on-secondary-container px-gutter-lg py-gutter-sm font-label text-label-lg transition-transform duration-state-change ease-state-change hover:-translate-y-0.5 hover:bg-aqua-brush focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <span data-design-text-token="label-lg">Follow @givanly_</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-light-surface-container-low border-t border-light-outline-variant py-gutter-lg px-page-margin">
+      <div class="max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+        <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">© 2026 Givanly Gracia Alinsky Torar — Graphic Design Student</span>
+        <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Crafted with Studio Sketchbook</span>
+      </div>
+    </footer>
+
+    <!-- Project Case Study Modal -->
+    <div id="project-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-gutter-md bg-light-on-surface/50" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="w-full max-w-2xl rounded-xl bg-light-surface-container-lowest border border-light-outline-variant shadow-xl overflow-hidden flex flex-col">
+        <div class="relative h-64 bg-light-surface-container-low">
+          <img id="modal-image" src="https://lh3.googleusercontent.com/aida/ALJJyrAGpMTP84ZvbfbkF8o8-K6j6crcWjCMglT1qTso0JK2CxLo1nAa8fYge2yGn6w8yXgiENsJKegDmH5d1SvlT1DLM0G16OrWAiKLaIm_JhYVSLOSzrQEagBXr0CvN8Tm7HdfkE5o6ZaM0ujeaOPkgNbkvkIYFdEBWXCVL428rUHPQokUP2lRDMcy5RHIdHe7AhWCi0oVDcOW2tGLA5mg-_xLb_cZdIRvUTypsPZVnIwuXAULSBGXj5XeD9VGK-bwcw" alt class="w-full h-full object-cover" data-stitch-original-src="2df3f74df69ac3b8===../../images/project_emoney_cards.jpg">
+          <!-- COMPONENT: button-icon -->
+          <button id="modal-close" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Close case study" class="absolute top-gutter-md right-gutter-md inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-lowest text-light-primary border border-light-outline-variant shadow-sm transition-transform duration-state-change ease-state-change hover:-translate-y-0.5 hover:bg-light-secondary-container">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+          </button>
+        </div>
+        <div class="p-gutter-xl flex flex-col gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <span id="modal-tag" class="font-body text-label-sm text-light-secondary uppercase" data-design-text-token="label-sm">Card Illustration • 2026</span>
+            <h3 id="modal-title" class="font-headline text-headline-lg text-light-primary" data-design-text-token="headline-lg">E-Money Tap-Card Series</h3>
+          </div>
+          <p id="modal-desc" class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+            Designed a six-card limited release celebrating regional folklore through layered vector shapes, custom lettering, and spot-UV card finishes.
+          </p>
+          <div class="flex items-center justify-end pt-gutter-sm border-t border-light-outline-variant">
+            <a href="mailto:givanearly@gmail.com?subject=Project%20Inquiry" class="inline-flex items-center justify-center gap-gutter-xs rounded-full bg-light-primary text-light-on-primary px-gutter-lg py-gutter-xs font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Inquire About Similar Work</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script data-stitch-original-script="2df3f74df69ac3b8===../../images/project_emoney_cards.jpg|||feb3e0cb53e7afbb===../../images/project_kopi_pagi.jpg|||cb3921faa5bb9413===../../images/project_festival_posters.jpg">
+    (function () {
+      const filterButtons = document.querySelectorAll('.filter-chip');
+      const projectCards = document.querySelectorAll('[data-project-card]');
+
+      filterButtons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const filter = btn.getAttribute('data-filter');
+          filterButtons.forEach((b) => {
+            b.classList.remove('bg-light-primary', 'text-light-on-primary');
+            b.classList.add('bg-light-secondary-container', 'text-light-on-secondary-container');
+          });
+          btn.classList.remove('bg-light-secondary-container', 'text-light-on-secondary-container');
+          btn.classList.add('bg-light-primary', 'text-light-on-primary');
+
+          projectCards.forEach((card) => {
+            const cat = card.getAttribute('data-category');
+            if (filter === 'all' || cat === filter) {
+              card.classList.remove('hidden');
+            } else {
+              card.classList.add('hidden');
+            }
+          });
+        });
+      });
+
+      const projects = {
+        emoney: {
+          tag: 'Card Illustration • 2026',
+          title: 'E-Money Tap-Card Series',
+          desc: 'A collectible series of six contactless transit and e-money cards pairing heritage folklore motifs with bold color blocking and tactile matte finishes.',
+          img: 'https://lh3.googleusercontent.com/aida/ALJJyrAGpMTP84ZvbfbkF8o8-K6j6crcWjCMglT1qTso0JK2CxLo1nAa8fYge2yGn6w8yXgiENsJKegDmH5d1SvlT1DLM0G16OrWAiKLaIm_JhYVSLOSzrQEagBXr0CvN8Tm7HdfkE5o6ZaM0ujeaOPkgNbkvkIYFdEBWXCVL428rUHPQokUP2lRDMcy5RHIdHe7AhWCi0oVDcOW2tGLA5mg-_xLb_cZdIRvUTypsPZVnIwuXAULSBGXj5XeD9VGK-bwcw'
+        },
+        kopipagi: {
+          tag: 'Brand & Packaging • 2025',
+          title: 'Kopi Pagi Visual Identity',
+          desc: 'Complete visual identity for a neighborhood coffee roastery, spanning illustrated roast pouches, die-cut mascot stickers, and kraft coasters.',
+          img: 'https://lh3.googleusercontent.com/aida/ALJJyrA1peBNEf9_mhivJkd1_Nv2K60i4RD3GGHdDHIzVCUzV6RzrN4W9mX23MpRMdJvaCvSy-N5h81w4D5m9Fe7D4rXPf8ZviK2VARwuHjb5v5BYMzikxaBdlxH9oTePs1EKcVrdoDkLA4iUEbvGcY2bqzHZfvNHlt1Ci0swV-MtmEG1VOREjjk9zN8iwpvSJNdh-WoZco2jwGAnHlKP6uxU6NT7PpABzg_8eC8jchjLLHOEwk0SFcSDTIoCkIK'
+        },
+        festival: {
+          tag: 'Editorial & Print • 2025',
+          title: 'Festival Seni Poster Series',
+          desc: 'A trio of screen-printed cultural arts posters combining expressive hand-lettering with layered geometric illustration and vibrant spot inks.',
+          img: 'https://lh3.googleusercontent.com/aida/ALJJyrAxqbvzJznkxbmbPuIjM3ZBdXUHkQdbOWhYgcfIUXctBlvBBeu14xQ70FPuOTtt9YCTgV8ye1kbnbDtQ3h-sQugFbvfG_c_FdZs1thSN5j4iYOTw02j0JfxcFxPLXUSzWp0tgv6npZIB0GzfdlYM2j_785BbSH-44wvth0wV1-jqbUwc0ShNem7Elt5grTG4u2fEZm1384iM_frFUTzH-Aiq-uHt1DyUjf3ksK02_WSmBPGK8n_IgZlaSBTOfdPdQ6cXw'
+        }
+      };
+
+      const modal = document.getElementById('project-modal');
+      const modalClose = document.getElementById('modal-close');
+      const modalTitle = document.getElementById('modal-title');
+      const modalTag = document.getElementById('modal-tag');
+      const modalDesc = document.getElementById('modal-desc');
+      const modalImg = document.getElementById('modal-image');
+
+      function openModal(key) {
+        const data = projects[key];
+        if (!data || !modal) return;
+        modalTag.textContent = data.tag;
+        modalTitle.textContent = data.title;
+        modalDesc.textContent = data.desc;
+        modalImg.src = data.img;
+        modalImg.alt = data.title;
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+      }
+
+      function closeModal() {
+        if (!modal) return;
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+      }
+
+      document.querySelectorAll('[data-open-modal]').forEach((trigger) => {
+        trigger.addEventListener('click', () => openModal(trigger.getAttribute('data-open-modal')));
+        trigger.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            openModal(trigger.getAttribute('data-open-modal'));
+          }
+        });
+      });
+
+      if (modalClose) modalClose.addEventListener('click', closeModal);
+      if (modal) {
+        modal.addEventListener('click', (e) => {
+          if (e.target === modal) closeModal();
+        });
+      }
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') closeModal();
+      });
+    })();
+  </script>
+
+
+</body></html>
